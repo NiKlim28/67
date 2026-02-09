@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>67</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .number {
+      font-size: 20vw;
+      font-weight: bold;
+      font-family: Arial, sans-serif;
+
+      background: linear-gradient(
+              270deg,
+              red,
+              orange,
+              yellow,
+              green,
+              cyan,
+              blue,
+              violet,
+              red
+      );
+      background-size: 800% 800%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      animation:
+              rainbow 5s linear infinite,
+              spin 0.9s linear infinite;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="number">67</div>
+
+<audio autoplay loop>
+  <source src="whistle-baby.mp3" type="audio/mpeg">
+  Ваш браузер не поддерживает аудио.
+</audio>
+
+</body>
+</html>
